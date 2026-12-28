@@ -1,0 +1,9 @@
+* text=auto
+gradlew text eol=lf
+gradlew.bat text eol=crlf
+*.sh text eol=lf
+*.aar binary
+*.jar binary
+*.png binary
+*.spm binary
+/app/src/main/assets/models/** -text

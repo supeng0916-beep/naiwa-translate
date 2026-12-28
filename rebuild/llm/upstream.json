@@ -1,0 +1,18 @@
+{
+  "name": "HY-MT1.5-1.8B-Q4_K_M.gguf",
+  "size": 1133080512,
+  "sha256": "4383ac0c3c8e476de98ff979c2a3f069f8c4fb385e7860cf2d28da896cc477c7",
+  "modelscope_url": "https://modelscope.cn/models/Tencent-Hunyuan/HY-MT1.5-1.8B-GGUF/resolve/master/HY-MT1.5-1.8B-Q4_K_M.gguf",
+  "modelscope_revision": "acac2122e32c8d7e6221fb135f918f6e6c87ce49",
+  "huggingface_url": "https://huggingface.co/tencent/HY-MT1.5-1.8B-GGUF/resolve/265b2e615a7dc9b06c435dc878829ad99a512ba2/HY-MT1.5-1.8B-Q4_K_M.gguf",
+  "huggingface_revision": "265b2e615a7dc9b06c435dc878829ad99a512ba2",
+  "model_card": "https://huggingface.co/tencent/HY-MT1.5-1.8B-GGUF",
+  "license": "https://huggingface.co/tencent/HY-MT1.5-1.8B-GGUF/blob/265b2e615a7dc9b06c435dc878829ad99a512ba2/License.txt",
+  "files": {
+    "License.txt": "1db8b9867bfe5a98f7e7de5a5844d75851d6a5134ad81faf2df31f12c101faa1",
+    "Notice.txt": "4ea10cbc4a36ba1e245db58ff67f5f8477fc81df0cbaf02168e3646a43849e69",
+    "README.md": "2964b2862140c58ae8256b80263074db663b06bb5bf8eddce72821237f1c96c1",
+    "HF-README.md": "a0bb039b004b8fa225ce1db982137ccc80c70cf4ebf122f519cf5ec48cb4cf98",
+    "HF-License.txt": "d7d9db858500ac9073f4b5decef8e208454357226f535f65079ce4376047569f"
+  }
+}

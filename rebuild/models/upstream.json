@@ -1,0 +1,29 @@
+{
+  "ja": {
+    "repo": "shun89/opus-mt-ja-zh",
+    "revision": "0728b51b9be02330f7bce262a4d47f611fd3a2a4",
+    "files": {
+      "config.json": "84bd79faf353cf3233c42ed718f41060afe1ad5e2087488724c023577b7b6b31",
+      "generation_config.json": "2ab60429e8730db869c88011a59c7e17fdf2abf2b63b7f98dc67e4d9206c96d5",
+      "pytorch_model.bin": "9378b7a9f8b727fb6c501a6e6772c4634d73d8b529c5d4397689a1f7a1fed9f7",
+      "source.spm": "25103859c8bbbe317e69b07551c55c53dc7943eebf078c56fbf5bc7f96d63289",
+      "special_tokens_map.json": "5e4d1f5e759d74cb1c2fe1d165cfc62b5237aa904de759380cd6f43042eec723",
+      "target.spm": "fe81460cde65383464718c26789ff8c5d818719c3f2c2c3cd36f42532579c56e",
+      "tokenizer_config.json": "1f7fa9b99448090018e512df079726957ec5992069810c91ded13d0becda789e",
+      "vocab.json": "c85719669d5888c2ff300bf97c33168bc2e9e1821bbf1fa52f912eea07e69e58"
+    }
+  },
+  "en": {
+    "repo": "Helsinki-NLP/opus-mt-en-zh",
+    "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+    "files": {
+      "config.json": "bcae8ed74fed77fb51c58462b62397fee6b1a1a34aece79183a0dd02ad329e71",
+      "generation_config.json": "837839ed0534a27084f9b980fc33f47729052dd89cb26cca7ac830765ed30e49",
+      "pytorch_model.bin": "69a1d6ec829cee349360b3b677ac0aa99a7d88822d1a6578370029efffdca3f5",
+      "source.spm": "5775ddc9e3ff2fae91554da56468ad35ff56edaba870fea74447bc7234bfdaa8",
+      "target.spm": "81dc94efa84e4025ef38d25d5d07429fe41e3eb29d44003f1db6fe98487b0052",
+      "tokenizer_config.json": "5df181fba586b7cb37d429c13c4f96cb43fb11de7bb6489733d9eded32418179",
+      "vocab.json": "f1832ca38f7aa158b9a944ff583e4901e6b37d9d4ad9241f03838e636e9cfb03"
+    }
+  }
+}

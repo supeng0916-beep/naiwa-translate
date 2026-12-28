@@ -1,0 +1,8 @@
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+  <background android:drawable="@color/launcher_bg"/>
+  <foreground>
+    <layer-list><item android:left="12dp" android:top="23dp" android:right="12dp" android:bottom="1dp">
+      <bitmap android:src="@drawable/naiwa" android:gravity="fill" android:filter="true"/>
+    </item></layer-list>
+  </foreground>
+</adaptive-icon>
